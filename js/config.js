@@ -5,8 +5,8 @@ var LINKS = {
 
 var ASSETS = {
   crest:       "images/Valthera.png",
-  bannerLeft:  "",
-  bannerRight: ""
+  bannerLeft:  "images/banner.png",
+  bannerRight: "images/banner.png"
 };
 
 var SCHEDULE = {
